@@ -1,0 +1,140 @@
+# AI Start 2025 - Git Ignore File
+
+# ========================================
+# OS Files
+# ========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ========================================
+# Editor Files
+# ========================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# ========================================
+# Node.js (if used)
+# ========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ========================================
+# Logs
+# ========================================
+logs/
+*.log
+
+# ========================================
+# Environment Variables
+# ========================================
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# ========================================
+# Build & Distribution
+# ========================================
+dist/
+build/
+out/
+*.min.css
+*.min.js
+*.map
+
+# ========================================
+# Temporary Files
+# ========================================
+tmp/
+temp/
+*.tmp
+*.bak
+*.cache
+
+# ========================================
+# Testing
+# ========================================
+coverage/
+.nyc_output/
+
+# ========================================
+# FTP Credentials
+# ========================================
+.ftpconfig
+.ftppass
+sftp-config.json
+
+# ========================================
+# Backup Files
+# ========================================
+*.backup
+*.old
+backup/
+
+# ========================================
+# Compressed Files
+# ========================================
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ========================================
+# Media (large files)
+# ========================================
+# Uncomment if needed
+# *.mp4
+# *.mov
+# *.avi
+# *.psd
+# *.ai
+
+# ========================================
+# Security & Sensitive Files
+# ========================================
+*.pem
+*.key
+*.crt
+*.p12
+credentials.json
+config/secrets.json
+
+# ========================================
+# Other
+# ========================================
+.sass-cache/
+.cache/
+.parcel-cache/

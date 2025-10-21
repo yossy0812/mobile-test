@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI Start 2025 - AIを始めるための総合ガイド。最新のAIツール、学習リソース、ロードマップを提供します。">
+    <meta name="keywords" content="AI,人工知能,機械学習,ディープラーニング,ChatGPT,Claude,AI学習,AIツール,2025">
+    <meta name="author" content="AI Start 2025">
+
+    <!-- OGP設定 -->
+    <meta property="og:title" content="AI Start 2025 - AIを始めるための総合ガイド">
+    <meta property="og:description" content="2025年からAIを学び始める方のための完全ガイド。ツール、リソース、ロードマップを網羅。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ai-start-2025.com/">
+    <meta property="og:image" content="https://ai-start-2025.com/images/og-image.jpg">
+    <meta property="og:site_name" content="AI Start 2025">
+    <meta property="og:locale" content="ja_JP">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AI Start 2025 - AIを始めるための総合ガイド">
+    <meta name="twitter:description" content="2025年からAIを学び始める方のための完全ガイド">
+    <meta name="twitter:image" content="https://ai-start-2025.com/images/og-image.jpg">
+
+    <title>AI Start 2025 - AIを始めるための総合ガイド</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ナビゲーション -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#" class="logo">
+                    <i class="fas fa-brain"></i>
+                    <span>AI Start 2025</span>
+                </a>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link">ホーム</a></li>
+                    <li><a href="#roadmap" class="nav-link">ロードマップ</a></li>
+                    <li><a href="#tools" class="nav-link">AIツール</a></li>
+                    <li><a href="#resources" class="nav-link">学習リソース</a></li>
+                    <li><a href="#trends" class="nav-link">トレンド</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="ダークモード切り替え">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="mobile-toggle" id="mobile-toggle" aria-label="メニュー">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ヒーローセクション -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-sparkles"></i>
+                    <span>2025年最新版</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="gradient-text">AI</span>を始める<br>
+                    完全ガイド
+                </h1>
+                <p class="hero-description">
+                    人工知能の世界へようこそ。初心者から上級者まで、<br>
+                    あなたのAI学習をサポートする総合プラットフォーム
+                </p>
+                <div class="hero-buttons">
+                    <a href="#roadmap" class="btn btn-primary">
+                        <span>今すぐ始める</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#tools" class="btn btn-secondary">
+                        <i class="fas fa-tools"></i>
+                        <span>ツールを見る</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">AIツール</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label">学習リソース</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">10K+</div>
+                        <div class="stat-label">学習者</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AIロードマップセクション -->
+    <section class="roadmap section" id="roadmap">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">学習パス</span>
+                <h2 class="section-title">AI学習ロードマップ</h2>
+                <p class="section-description">
+                    段階的に学べる体系的なカリキュラム。あなたのレベルに合わせて始められます。
+                </p>
+            </div>
+
+            <div class="roadmap-timeline">
+                <!-- 初心者レベル -->
+                <div class="roadmap-item" data-level="beginner">
+                    <div class="roadmap-marker">
+                        <div class="marker-icon">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                    </div>
+                    <div class="roadmap-content">
+                        <div class="roadmap-badge beginner">初級</div>
+                        <h3 class="roadmap-title">AI基礎を理解する</h3>
+                        <p class="roadmap-description">
+                            AIの基本概念、機械学習の仕組み、実用的なAIツールの使い方を学びます。
+                        </p>
+                        <ul class="roadmap-list">
+                            <li><i class="fas fa-check"></i> AIと機械学習の基礎知識</li>
+                            <li><i class="fas fa-check"></i> ChatGPT、Claudeなどの使い方</li>
+                            <li><i class="fas fa-check"></i> プロンプトエンジニアリング入門</li>
+                            <li><i class="fas fa-check"></i> 画像生成AIツールの活用</li>
+                        </ul>
+                        <div class="roadmap-duration">
+                            <i class="fas fa-clock"></i>
+                            <span>学習期間: 1-2ヶ月</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 中級レベル -->
+                <div class="roadmap-item" data-level="intermediate">
+                    <div class="roadmap-marker">
+                        <div class="marker-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                    </div>
+                    <div class="roadmap-content">
+                        <div class="roadmap-badge intermediate">中級</div>
+                        <h3 class="roadmap-title">実践的なスキルを習得</h3>
+                        <p class="roadmap-description">
+                            Pythonプログラミング、機械学習ライブラリ、データ分析の実践スキルを身につけます。
+                        </p>
+                        <ul class="roadmap-list">
+                            <li><i class="fas fa-check"></i> Python基礎とデータ分析</li>
+                            <li><i class="fas fa-check"></i> NumPy、Pandas、Matplotlibの習得</li>
+                            <li><i class="fas fa-check"></i> scikit-learnで機械学習実装</li>
+                            <li><i class="fas fa-check"></i> 実データでのプロジェクト経験</li>
+                        </ul>
+                        <div class="roadmap-duration">
+                            <i class="fas fa-clock"></i>
+                            <span>学習期間: 3-4ヶ月</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 上級レベル -->
+                <div class="roadmap-item" data-level="advanced">
+                    <div class="roadmap-marker">
+                        <div class="marker-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                    </div>
+                    <div class="roadmap-content">
+                        <div class="roadmap-badge advanced">上級</div>
+                        <h3 class="roadmap-title">ディープラーニングをマスター</h3>
+                        <p class="roadmap-description">
+                            最先端のディープラーニング技術、大規模言語モデル、AIエンジニアリングを習得します。
+                        </p>
+                        <ul class="roadmap-list">
+                            <li><i class="fas fa-check"></i> TensorFlow、PyTorchでのDL実装</li>
+                            <li><i class="fas fa-check"></i> CNN、RNN、Transformerの理解</li>
+                            <li><i class="fas fa-check"></i> LLMファインチューニング</li>
+                            <li><i class="fas fa-check"></i> MLOpsとモデルデプロイ</li>
+                        </ul>
+                        <div class="roadmap-duration">
+                            <i class="fas fa-clock"></i>
+                            <span>学習期間: 6ヶ月以上</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AIツールセクション -->
+    <section class="tools section" id="tools">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">推奨ツール</span>
+                <h2 class="section-title">おすすめAIツール</h2>
+                <p class="section-description">
+                    2025年最新の実用的なAIツールを厳選。業務効率化から創作活動まで幅広くカバー。
+                </p>
+            </div>
+
+            <div class="tools-grid">
+                <!-- ChatGPT -->
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-comment-dots"></i>
+                    </div>
+                    <h3 class="tool-name">ChatGPT</h3>
+                    <p class="tool-category">対話型AI</p>
+                    <p class="tool-description">
+                        OpenAIが開発した最先端の対話型AI。質問応答、文章作成、コード生成など幅広く活用できます。
+                    </p>
+                    <div class="tool-features">
+                        <span class="feature-tag">無料プラン有</span>
+                        <span class="feature-tag">日本語対応</span>
+                        <span class="feature-tag">API提供</span>
+                    </div>
+                    <a href="https://chat.openai.com/" target="_blank" rel="noopener" class="tool-link">
+                        <span>試してみる</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+                <!-- Claude -->
+                <div class="tool-card featured">
+                    <div class="featured-badge">おすすめ</div>
+                    <div class="tool-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="tool-name">Claude</h3>
+                    <p class="tool-category">対話型AI</p>
+                    <p class="tool-description">
+                        Anthropicが開発した安全性重視のAI。長文処理に優れ、高度な分析や創作活動をサポート。
+                    </p>
+                    <div class="tool-features">
+                        <span class="feature-tag">無料プラン有</span>
+                        <span class="feature-tag">日本語対応</span>
+                        <span class="feature-tag">長文対応</span>
+                    </div>
+                    <a href="https://claude.ai/" target="_blank" rel="noopener" class="tool-link">
+                        <span>試してみる</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+                <!-- Midjourney -->
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="tool-name">Midjourney</h3>
+                    <p class="tool-category">画像生成AI</p>
+                    <p class="tool-description">
+                        テキストから美しい画像を生成。アート作品からビジネス素材まで多様な用途に対応。
+                    </p>
+                    <div class="tool-features">
+                        <span class="feature-tag">高品質</span>
+                        <span class="feature-tag">商用利用可</span>
+                        <span class="feature-tag">Discord連携</span>
+                    </div>
+                    <a href="https://www.midjourney.com/" target="_blank" rel="noopener" class="tool-link">
+                        <span>試してみる</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+                <!-- GitHub Copilot -->
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="tool-name">GitHub Copilot</h3>
+                    <p class="tool-category">コード補完AI</p>
+                    <p class="tool-description">
+                        AIがコーディングをサポート。リアルタイムでコード提案を行い、開発効率を大幅に向上。
+                    </p>
+                    <div class="tool-features">
+                        <span class="feature-tag">多言語対応</span>
+                        <span class="feature-tag">IDE連携</span>
+                        <span class="feature-tag">学生無料</span>
+                    </div>
+                    <a href="https://github.com/features/copilot" target="_blank" rel="noopener" class="tool-link">
+                        <span>試してみる</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+                <!-- Notion AI -->
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3 class="tool-name">Notion AI</h3>
+                    <p class="tool-category">文書作成AI</p>
+                    <p class="tool-description">
+                        Notion内で使えるAIアシスタント。文章作成、要約、翻訳などをシームレスに実行。
+                    </p>
+                    <div class="tool-features">
+                        <span class="feature-tag">統合型</span>
+                        <span class="feature-tag">要約機能</span>
+                        <span class="feature-tag">翻訳対応</span>
+                    </div>
+                    <a href="https://www.notion.so/product/ai" target="_blank" rel="noopener" class="tool-link">
+                        <span>試してみる</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+                <!-- Stable Diffusion -->
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3 class="tool-name">Stable Diffusion</h3>
+                    <p class="tool-category">画像生成AI</p>
+                    <p class="tool-description">
+                        オープンソースの画像生成AI。ローカル環境で動作し、カスタマイズ性が高いのが特徴。
+                    </p>
+                    <div class="tool-features">
+                        <span class="feature-tag">オープンソース</span>
+                        <span class="feature-tag">無料</span>
+                        <span class="feature-tag">カスタマイズ可</span>
+                    </div>
+                    <a href="https://stability.ai/" target="_blank" rel="noopener" class="tool-link">
+                        <span>試してみる</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 学習リソースセクション -->
+    <section class="resources section" id="resources">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">学習支援</span>
+                <h2 class="section-title">学習リソース</h2>
+                <p class="section-description">
+                    厳選された学習教材とコミュニティ。効率的にAIスキルを身につけましょう。
+                </p>
+            </div>
+
+            <div class="resources-grid">
+                <!-- オンライン講座 -->
+                <div class="resource-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3 class="category-title">オンライン講座</h3>
+                    </div>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <h4 class="resource-name">Coursera - Machine Learning</h4>
+                            <p class="resource-author">by Andrew Ng</p>
+                            <div class="resource-meta">
+                                <span class="meta-item"><i class="fas fa-star"></i> 4.9</span>
+                                <span class="meta-item"><i class="fas fa-users"></i> 500万人+</span>
+                                <span class="meta-item"><i class="fas fa-language"></i> 日本語字幕</span>
+                            </div>
+                        </div>
+                        <div class="resource-item">
+                            <h4 class="resource-name">Fast.ai - Practical Deep Learning</h4>
+                            <p class="resource-author">by Jeremy Howard</p>
+                            <div class="resource-meta">
+                                <span class="meta-item"><i class="fas fa-star"></i> 4.8</span>
+                                <span class="meta-item"><i class="fas fa-dollar-sign"></i> 無料</span>
+                                <span class="meta-item"><i class="fas fa-code"></i> 実践的</span>
+                            </div>
+                        </div>
+                        <div class="resource-item">
+                            <h4 class="resource-name">Udemy - AI・機械学習完全ガイド</h4>
+                            <p class="resource-author">日本語講座</p>
+                            <div class="resource-meta">
+                                <span class="meta-item"><i class="fas fa-star"></i> 4.7</span>
+                                <span class="meta-item"><i class="fas fa-clock"></i> 30時間</span>
+                                <span class="meta-item"><i class="fas fa-certificate"></i> 修了証</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 書籍 -->
+                <div class="resource-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3 class="category-title">おすすめ書籍</h3>
+                    </div>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <h4 class="resource-name">ゼロから作るDeep Learning</h4>
+                            <p class="resource-author">斎藤康毅</p>
+                            <div class="resource-meta">
+                                <span class="meta-item"><i class="fas fa-star"></i> ベストセラー</span>
+                                <span class="meta-item"><i class="fas fa-flag"></i> 日本語</span>
+                                <span class="meta-item"><i class="fas fa-layer-group"></i> 初級〜中級</span>
+                            </div>
+                        </div>
+                        <div class="resource-item">
+                            <h4 class="resource-name">Hands-On Machine Learning</h4>
+                            <p class="resource-author">Aurélien Géron</p>
+                            <div class="resource-meta">
+                                <span class="meta-item"><i class="fas fa-star"></i> 4.7</span>
+                                <span class="meta-item"><i class="fas fa-code"></i> コード付き</span>
+                                <span class="meta-item"><i class="fas fa-layer-group"></i> 中級〜上級</span>
+                            </div>
+                        </div>
+                        <div class="resource-item">
+                            <h4 class="resource-name">AIエンジニアのための機械学習システムデザインパターン</h4>
+                            <p class="resource-author">澁井雄介</p>
+                            <div class="resource-meta">
+                                <span class="meta-item"><i class="fas fa-star"></i> 4.5</span>
+                                <span class="meta-item"><i class="fas fa-flag"></i> 日本語</span>
+                                <span class="meta-item"><i class="fas fa-briefcase"></i> 実務向け</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- コミュニティ -->
+                <div class="resource-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="category-title">コミュニティ</h3>
+                    </div>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <h4 class="resource-name">Kaggle</h4>
+                            <p class="resource-author">データサイエンスコミュニティ</p>
+                            <div class="resource-meta">
+                                <span class="meta-item"><i class="fas fa-trophy"></i> コンペ</span>
+                                <span class="meta-item"><i class="fas fa-database"></i> データセット</span>
+                                <span class="meta-item"><i class="fas fa-users"></i> 1000万人+</span>
+                            </div>
+                        </div>
+                        <div class="resource-item">
+                            <h4 class="resource-name">Hugging Face</h4>
+                            <p class="resource-author">AI/MLコミュニティ</p>
+                            <div class="resource-meta">
+                                <span class="meta-item"><i class="fas fa-cube"></i> モデル共有</span>
+                                <span class="meta-item"><i class="fas fa-code"></i> オープンソース</span>
+                                <span class="meta-item"><i class="fas fa-rocket"></i> 最先端</span>
+                            </div>
+                        </div>
+                        <div class="resource-item">
+                            <h4 class="resource-name">AI/ML Discord コミュニティ</h4>
+                            <p class="resource-author">日本語コミュニティ</p>
+                            <div class="resource-meta">
+                                <span class="meta-item"><i class="fas fa-comments"></i> リアルタイム</span>
+                                <span class="meta-item"><i class="fas fa-flag"></i> 日本語</span>
+                                <span class="meta-item"><i class="fas fa-hands-helping"></i> 質問歓迎</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- YouTube -->
+                <div class="resource-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fab fa-youtube"></i>
+                        </div>
+                        <h3 class="category-title">YouTube チャンネル</h3>
+                    </div>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <h4 class="resource-name">3Blue1Brown</h4>
+                            <p class="resource-author">数学的理解を深める</p>
+                            <div class="resource-meta">
+                                <span class="meta-item"><i class="fas fa-star"></i> 500万人</span>
+                                <span class="meta-item"><i class="fas fa-chart-line"></i> 視覚的解説</span>
+                                <span class="meta-item"><i class="fas fa-language"></i> 英語</span>
+                            </div>
+                        </div>
+                        <div class="resource-item">
+                            <h4 class="resource-name">StatQuest</h4>
+                            <p class="resource-author">統計とMLの基礎</p>
+                            <div class="resource-meta">
+                                <span class="meta-item"><i class="fas fa-star"></i> 100万人</span>
+                                <span class="meta-item"><i class="fas fa-smile"></i> 分かりやすい</span>
+                                <span class="meta-item"><i class="fas fa-language"></i> 英語</span>
+                            </div>
+                        </div>
+                        <div class="resource-item">
+                            <h4 class="resource-name">キカガク</h4>
+                            <p class="resource-author">日本語AI学習チャンネル</p>
+                            <div class="resource-meta">
+                                <span class="meta-item"><i class="fas fa-star"></i> 10万人</span>
+                                <span class="meta-item"><i class="fas fa-flag"></i> 日本語</span>
+                                <span class="meta-item"><i class="fas fa-graduation-cap"></i> 初心者向け</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- トレンドセクション -->
+    <section class="trends section" id="trends">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">最新情報</span>
+                <h2 class="section-title">2025年AIトレンド</h2>
+                <p class="section-description">
+                    押さえておきたい最新のAI技術とトレンド。業界の動向をキャッチアップしましょう。
+                </p>
+            </div>
+
+            <div class="trends-grid">
+                <div class="trend-card">
+                    <div class="trend-number">01</div>
+                    <div class="trend-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="trend-title">AIエージェントの台頭</h3>
+                    <p class="trend-description">
+                        自律的に行動し、複雑なタスクを実行するAIエージェントが急速に発展。ビジネスプロセスの自動化が加速しています。
+                    </p>
+                    <div class="trend-tags">
+                        <span class="tag">AutoGPT</span>
+                        <span class="tag">LangChain</span>
+                        <span class="tag">自動化</span>
+                    </div>
+                </div>
+
+                <div class="trend-card">
+                    <div class="trend-number">02</div>
+                    <div class="trend-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3 class="trend-title">マルチモーダルAI</h3>
+                    <p class="trend-description">
+                        テキスト、画像、音声、動画を統合的に処理できるマルチモーダルモデルが主流に。GPT-4Vやその他のモデルが進化中。
+                    </p>
+                    <div class="trend-tags">
+                        <span class="tag">GPT-4V</span>
+                        <span class="tag">Gemini</span>
+                        <span class="tag">統合AI</span>
+                    </div>
+                </div>
+
+                <div class="trend-card">
+                    <div class="trend-number">03</div>
+                    <div class="trend-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="trend-title">AI安全性とガバナンス</h3>
+                    <p class="trend-description">
+                        AIの安全性、倫理、規制への関心が高まり、責任あるAI開発が重要視されています。企業のAIガバナンス体制構築が進行中。
+                    </p>
+                    <div class="trend-tags">
+                        <span class="tag">AI倫理</span>
+                        <span class="tag">規制対応</span>
+                        <span class="tag">透明性</span>
+                    </div>
+                </div>
+
+                <div class="trend-card">
+                    <div class="trend-number">04</div>
+                    <div class="trend-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3 class="trend-title">エッジAIとローカルLLM</h3>
+                    <p class="trend-description">
+                        プライバシー保護とコスト削減のため、ローカル環境で動作する軽量AIモデルが注目。Llama、Mistralなどのオープンソースモデルが人気。
+                    </p>
+                    <div class="trend-tags">
+                        <span class="tag">Llama 3</span>
+                        <span class="tag">Mistral</span>
+                        <span class="tag">オンデバイスAI</span>
+                    </div>
+                </div>
+
+                <div class="trend-card">
+                    <div class="trend-number">05</div>
+                    <div class="trend-icon">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                    <h3 class="trend-title">AI開発ツールの進化</h3>
+                    <p class="trend-description">
+                        コーディング支援、デバッグ、テスト自動化など、開発者向けAIツールが劇的に進化。GitHub Copilot、Cursorなどが開発を変革。
+                    </p>
+                    <div class="trend-tags">
+                        <span class="tag">Copilot</span>
+                        <span class="tag">Cursor</span>
+                        <span class="tag">開発支援</span>
+                    </div>
+                </div>
+
+                <div class="trend-card">
+                    <div class="trend-number">06</div>
+                    <div class="trend-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3 class="trend-title">産業特化型AI</h3>
+                    <p class="trend-description">
+                        医療、法律、金融など、特定分野に特化したAIモデルが登場。専門知識とAIの融合により、業界変革が加速しています。
+                    </p>
+                    <div class="trend-tags">
+                        <span class="tag">医療AI</span>
+                        <span class="tag">法務AI</span>
+                        <span class="tag">金融AI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTAセクション -->
+    <section class="cta section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">今すぐAI学習を始めよう</h2>
+                <p class="cta-description">
+                    あなたのペースで、あなたのスタイルで。<br>
+                    AIの世界への第一歩を踏み出しましょう。
+                </p>
+                <div class="cta-buttons">
+                    <a href="#roadmap" class="btn btn-primary btn-large">
+                        <span>学習を開始</span>
+                        <i class="fas fa-rocket"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-brain"></i>
+                        <span>AI Start 2025</span>
+                    </div>
+                    <p class="footer-description">
+                        AIを始めるための総合プラットフォーム。<br>
+                        初心者から上級者まで、すべての学習者をサポートします。
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Discord">
+                            <i class="fab fa-discord"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">クイックリンク</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">ホーム</a></li>
+                        <li><a href="#roadmap">ロードマップ</a></li>
+                        <li><a href="#tools">AIツール</a></li>
+                        <li><a href="#resources">学習リソース</a></li>
+                        <li><a href="#trends">トレンド</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">リソース</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">ブログ</a></li>
+                        <li><a href="#">ニュースレター</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">サポート</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">法的情報</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">利用規約</a></li>
+                        <li><a href="#">プライバシーポリシー</a></li>
+                        <li><a href="#">クッキーポリシー</a></li>
+                        <li><a href="#">お問い合わせ</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; 2025 AI Start 2025. All rights reserved.
+                </p>
+                <p class="made-with">
+                    Made with <i class="fas fa-heart"></i> for AI learners
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- トップに戻るボタン -->
+    <button class="back-to-top" id="back-to-top" aria-label="トップに戻る">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
