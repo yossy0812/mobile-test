@@ -1,0 +1,10 @@
+# AI Start 2025 - Robots.txt
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://ai-start-2025.com/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 5
